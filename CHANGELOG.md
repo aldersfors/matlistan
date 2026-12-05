@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.8.7](https://github.com/aldersfors/matlistan/compare/v0.8.6...v0.8.7) (2026-12-04)
+
+
+### Bug fixes
+
+* **deps:** update module github.com/anthropics/anthropic-sdk-go/v2 to v2.15.0 ([#247](https://github.com/aldersfors/matlistan/issues/247)) ([e6d9ac6](https://github.com/aldersfors/matlistan/commit/e6d9ac6754a005a999510e0bdb5917ef2bd47a42))
+* **deps:** update module github.com/openai/openai-go/v3 to v3.107.0 ([#248](https://github.com/aldersfors/matlistan/issues/248)) ([6fd0b39](https://github.com/aldersfors/matlistan/commit/6fd0b39b1a4d5bf518efaaf66f6f6474b134df48))
+* **deps:** update module github.com/openai/openai-go/v3 to v3.108.0 ([#255](https://github.com/aldersfors/matlistan/issues/255)) ([bf2dad0](https://github.com/aldersfors/matlistan/commit/bf2dad08521472cdf866c15c554c97088fd38f0d))
+* **deps:** update module github.com/pressly/goose/v3 to v3.30.2 ([#253](https://github.com/aldersfors/matlistan/issues/253)) ([4400b2f](https://github.com/aldersfors/matlistan/commit/4400b2fc4efdab16cb74ff80b663b0f5ded2ccba))
+
 ## [0.8.6](https://github.com/aldersfors/matlistan/compare/v0.8.5...v0.8.6) (2026-11-25)
 
 
