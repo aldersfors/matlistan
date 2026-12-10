@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.8.8](https://github.com/aldersfors/matlistan/compare/v0.8.7...v0.8.8) (2026-12-10)
+
+
+### Bug fixes
+
+* **deps:** update module github.com/anthropics/anthropic-sdk-go/v2 to v2.17.0 ([#257](https://github.com/aldersfors/matlistan/issues/257)) ([2a289f4](https://github.com/aldersfors/matlistan/commit/2a289f4e9dec390d3fa7a9cdb526c225a316b1b1))
+* **deps:** update module github.com/anthropics/anthropic-sdk-go/v2 to v2.18.0 ([#264](https://github.com/aldersfors/matlistan/issues/264)) ([d164bad](https://github.com/aldersfors/matlistan/commit/d164bade07154bcad281ce44f5a97228c9abd878))
+* **deps:** update module github.com/coreos/go-oidc/v3 to v3.22.0 ([#265](https://github.com/aldersfors/matlistan/issues/265)) ([914d2fa](https://github.com/aldersfors/matlistan/commit/914d2fa259220a588bf055c391dc61c47da78d27))
+* **deps:** update module github.com/openai/openai-go/v3 to v3.111.0 ([#258](https://github.com/aldersfors/matlistan/issues/258)) ([fc4952c](https://github.com/aldersfors/matlistan/commit/fc4952ce6c142520b25b05dd02c3ee2718189b31))
+
 ## [0.8.7](https://github.com/aldersfors/matlistan/compare/v0.8.6...v0.8.7) (2026-12-04)
 
 
