@@ -1,7 +1,7 @@
 [tools]
 go = "1.27.5"
 golangci-lint = "2.16.0"
-ko = "0.19.1"
+ko = "0.19.2"
 helm = "4.3.3"
 # cook.js tests and hack/shoot.mjs; no npm packages.
 node = "22.23.2"
