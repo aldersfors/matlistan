@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.8.9](https://github.com/aldersfors/matlistan/compare/v0.8.8...v0.8.9) (2026-12-26)
+
+
+### Bug fixes
+
+* **deps:** update module github.com/anthropics/anthropic-sdk-go/v2 to v2.25.0 ([#305](https://github.com/aldersfors/matlistan/issues/305)) ([fea39cb](https://github.com/aldersfors/matlistan/commit/fea39cb5b6c0f0078c68fc24b85adf51c074a594))
+* **deps:** update module github.com/failsafe-go/failsafe-go to v0.9.9 ([#308](https://github.com/aldersfors/matlistan/issues/308)) ([ed7c178](https://github.com/aldersfors/matlistan/commit/ed7c1783ab385f23b20858c1c09a7d28ac169f4a))
+
 ## [0.8.8](https://github.com/aldersfors/matlistan/compare/v0.8.7...v0.8.8) (2026-12-23)
 
 
