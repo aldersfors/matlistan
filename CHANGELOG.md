@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.8.9](https://github.com/aldersfors/matlistan/compare/v0.8.8...v0.8.9) (2027-01-01)
+
+
+### Bug fixes
+
+* **deps:** update module github.com/anthropics/anthropic-sdk-go/v2 to v2.25.0 ([#305](https://github.com/aldersfors/matlistan/issues/305)) ([fea39cb](https://github.com/aldersfors/matlistan/commit/fea39cb5b6c0f0078c68fc24b85adf51c074a594))
+* **deps:** update module github.com/anthropics/anthropic-sdk-go/v2 to v2.27.0 ([#310](https://github.com/aldersfors/matlistan/issues/310)) ([00f073b](https://github.com/aldersfors/matlistan/commit/00f073bca495e844f5f9001c0f0381c32fd965e1))
+* **deps:** update module github.com/failsafe-go/failsafe-go to v0.9.9 ([#308](https://github.com/aldersfors/matlistan/issues/308)) ([ed7c178](https://github.com/aldersfors/matlistan/commit/ed7c1783ab385f23b20858c1c09a7d28ac169f4a))
+* **deps:** update module github.com/jackc/pgx/v5 to v5.14.0 ([#318](https://github.com/aldersfors/matlistan/issues/318)) ([982854d](https://github.com/aldersfors/matlistan/commit/982854db4b7bb2554a64192e9c333ef69a5671ac))
+* **deps:** update module github.com/jackc/pgx/v5 to v5.14.1 ([#325](https://github.com/aldersfors/matlistan/issues/325)) ([1de2678](https://github.com/aldersfors/matlistan/commit/1de2678714ddca884de4bf9ad79615118c000274))
+
 ## [0.8.8](https://github.com/aldersfors/matlistan/compare/v0.8.7...v0.8.8) (2026-12-23)
 
 
